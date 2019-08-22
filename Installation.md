@@ -12,6 +12,8 @@ TEST_DB_URL=postgres://anotherurl
 SECRET=very-secret-word-no-one
 ```
 
+The databases url are actual local databases you have access (like your local ones), can be the same.
+
 ### Initalise the DB
 
 ```
