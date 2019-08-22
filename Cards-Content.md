@@ -25,3 +25,5 @@ Capital is production and productivity, the potential for action and the urge to
 ### The Market
 The Market is opportunity, luck both good and bad, the merry-go-round of chance and speculation. The Market is boom and bust, bull and bear, buy and sell, pump and dump: all things pass through The Market, and The Market passes through all things. The Market passes through all things. The Market can be feared and adored, gamed by cunning and tamed by regulation, but it can never be trusted - even, if not especially, by those it has favoured in the past. Pick a number, place your bet.
 
+### The Meme
+The Meme is a bright nightmare or a dark daydream dragged out of the far corners of the culture, a joke that goes bump in the night. The Meme is the unspeakable spoken as cliché, the stereotype raised to the status of art. The meme is all that's wrong with that thing you love, and everything that's good about that thing you hate. The Meme like fiction, is the little lie that sometimes tells a larger truth. The Meme can question Authority or speak on Authority's behalf. The Meme is clever but cruel: it's all fun and games until it's your face on 4chan.
